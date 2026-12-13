@@ -66,6 +66,13 @@ Flip & Flow is a browser-based circle packing puzzle on the sphere. Each circle 
 * [Flip & Flow](https://johncbowers.github.io/flipflow-puzzle/)
 * [GitHub](https://github.com/johncbowers/flipflow-puzzle)
 
+## Diffusion Canvas
+
+Diffusion Canvas is a browser-based vector drawing tool for diffusion curves. Each curve carries colors on its left and right sides, and the colors spread smoothly until they meet other curves, so a handful of curves gives soft, painterly shading. A side can be a color ramp, a gradient fill or a texture. Rendering is GPU ray tracing with WebGPU, following our paper ["A Ray Tracing Approach to Diffusion Curves"](https://doi.org/10.1111/j.1467-8659.2011.01994.x) (Computer Graphics Forum, 2011). It needs a browser with WebGPU (recent Chrome or Edge, Safari 26+, Firefox 141+).
+
+* [Diffusion Canvas](https://johncbowers.github.io/diffusion-canvas/)
+* [GitHub](https://github.com/johncbowers/diffusion-canvas)
+
 ## Other
 
 * [KINARI](https://web.archive.org/web/20191226011820/http://kinari.cs.umass.edu:80/Site/index.html). I collaborate with [Ileana Streinu](http://cs.smith.edu/~streinu/) on the protein rigidity analysis software Kinari. 
