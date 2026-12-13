@@ -349,6 +349,17 @@ body,
   border-image: var(--byrne-rule) 1;
 }
 .md-footer-meta { background-color: var(--md-footer-bg-color--dark); }
+/* The theme colors footer text, links and icons with the page ink, which is
+   dark on the ink-colored bar: inside the footer, the "ink" is paper. */
+.md-footer,
+.md-footer-meta {
+  --md-default-fg-color: #f6efdc;
+  --md-default-fg-color--light: #e9dfc6;
+  --md-default-fg-color--lighter: #cfc4a8;
+  color: #e9dfc6;
+}
+.md-footer-meta.md-typeset a:hover,
+.md-footer-meta.md-typeset a:focus { color: var(--byrne-yellow); }
 
 /* Accessibility: a focus ring that shows on cream and on ink */
 :focus-visible {
