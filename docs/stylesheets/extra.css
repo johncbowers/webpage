@@ -89,6 +89,19 @@ body,
 .md-header .md-search__button kbd,
 .md-header .md-search__button * { color: inherit; }
 
+/* Wide screens: line the search box up with the left edge of the page text
+   (sidebar width + the content's left margin), instead of the theme's spot
+   at the content's right edge. The light/dark toggle then sits at the right. */
+@media screen and (min-width: 76.25em) {
+  .md-header__inner { position: relative; }
+  .md-header .md-search {
+    position: absolute;
+    left: calc(12.1rem + 1.2rem);
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}
+
 .md-tabs {
   background-color: var(--byrne-paper);
   color: var(--byrne-ink);
