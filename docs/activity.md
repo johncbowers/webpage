@@ -4,7 +4,7 @@ title: News
 
 ### 2026
 
-* I am co-organizing the [AI-assisted coding for Mathematical Exploration](https://icerm.brown.edu/program/hot_topics_workshop/htw-26-aia) Hot Topics workshop at [ICERM](https://icerm.brown.edu), December 11-13, 2026, with Laura Taalman, Aaron Abrams, David Bachman, and Martin Skrodzki.
+* In December 2026, I co-organized the [AI-assisted coding for Mathematical Exploration](https://icerm.brown.edu/program/hot_topics_workshop/htw-26-aia) Hot Topics workshop at [ICERM](https://icerm.brown.edu), December 11-13, 2026, with Laura Taalman, Aaron Abrams, David Bachman, and Martin Skrodzki. At the workshop I gave a software tutorial, "Real-time walk through of the entire process of app-building with AI assistance."
 
 * In April 2026, my undergraduate research group presented the poster "Unfolding Koebe Polyhedra" at the CISE Research Showcase at JMU. You can try the [coin unfolding explorer](https://johncbowers.github.io/coin_unfold/).
 * In April 2026, I chaired the site-visit team for the Academic Program Review of JMU's Department of Mathematics and Statistics.
