@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Euclid I.1 in Byrne's colors">
+  <!-- Euclid I.1, as Byrne drew it: two circles and the equilateral triangle on their common radius -->
+  <circle cx="18" cy="28" r="12" fill="none" stroke="#1f4f8f" stroke-width="2.2"/>
+  <circle cx="30" cy="28" r="12" fill="none" stroke="#c8352a" stroke-width="2.2"/>
+  <polygon points="18,28 30,28 24,17.6" fill="#e9b625"/>
+  <line x1="18" y1="28" x2="30" y2="28" stroke="#1f1b16" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="18" y1="28" x2="24" y2="17.6" stroke="#1f4f8f" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="30" y1="28" x2="24" y2="17.6" stroke="#c8352a" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

@@ -32,10 +32,14 @@ features = [
   "search.highlight",
 ]
 
-[project.theme.icon]
-logo = "lucide/circle"
+# Euclid I.1 in Byrne's colors (docs/images/byrne-mark.svg)
+logo = "images/byrne-mark.svg"
 
-# JMU purple/gold; actual colors set in docs/stylesheets/extra.css
+[project.theme.font]
+text = "Libre Caslon Text"
+code = "JetBrains Mono"
+
+# After Byrne's Euclid; actual colors set in docs/stylesheets/extra.css
 [[project.theme.palette]]
 media = "(prefers-color-scheme: light)"
 scheme = "default"

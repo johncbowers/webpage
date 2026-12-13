@@ -19,8 +19,9 @@ front matter (`template:` dropped), a `# Bio` heading on the home page, and
   teaching, contact). Update office hours and teaching each semester.
 - `overrides/main.html`: puts the bio in the sidebar, and under the home page
   on phones.
-- `docs/stylesheets/extra.css`: JMU purple/gold, shared look with the
-  department sites.
+- `docs/stylesheets/extra.css`: look after Oliver Byrne's Euclid (1847): cream paper,
+  Caslon type, red/yellow/blue rules, initials and list markers. Logo:
+  `docs/images/byrne-mark.svg` (Euclid I.1 in Byrne's colors).
 
 ## Building locally
 

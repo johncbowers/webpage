@@ -1,40 +1,223 @@
-/* Colors and header match JMU-CS/research and JMU-CS/research-talks. */
-/* JMU purple (#450084) and gold (#CBB677) */
+/* After Oliver Byrne's Euclid (1847): ink on cream paper, Caslon type,
+   and the three primaries (vermilion, yellow, blue) used as figures, rules
+   and initials rather than as decoration everywhere. */
+
+@import url("https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&display=swap");
+
 :root {
-  --md-primary-fg-color: #450084;
-  --md-primary-fg-color--light: #6a2fa0;
-  --md-primary-fg-color--dark: #2f005c;
-  --md-accent-fg-color: #6a2fa0;
-  --md-typeset-a-color: #450084;
-}
-[data-md-color-scheme="slate"] {
-  --md-accent-fg-color: #cbb677;
-  --md-typeset-a-color: #cbb677;
+  --byrne-paper: #f6efdc;
+  --byrne-paper-deep: #ede3c8;
+  --byrne-ink: #1f1b16;
+  --byrne-ink-soft: #4a4237;
+  --byrne-red: #c8352a;
+  --byrne-yellow: #e9b625;
+  --byrne-blue: #1f4f8f;
+  --byrne-rule: linear-gradient(90deg,
+      var(--byrne-red) 0 33.33%,
+      var(--byrne-yellow) 33.33% 66.66%,
+      var(--byrne-blue) 66.66% 100%);
+  --byrne-display: "Libre Caslon Display", "Libre Caslon Text", Georgia, serif;
 }
 
-/* Purple header bar with a thin gold rule */
+/* Theme colors, light (default) */
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: var(--byrne-paper);
+  --md-default-fg-color: var(--byrne-ink);
+  --md-default-fg-color--light: var(--byrne-ink-soft);
+  --md-typeset-color: var(--byrne-ink);
+  --md-primary-fg-color: var(--byrne-paper);
+  --md-primary-fg-color--light: var(--byrne-paper-deep);
+  --md-primary-fg-color--dark: var(--byrne-paper-deep);
+  --md-primary-bg-color: var(--byrne-ink);
+  --md-primary-bg-color--light: var(--byrne-ink-soft);
+  --md-accent-fg-color: var(--byrne-red);
+  --md-typeset-a-color: var(--byrne-blue);
+  --md-code-bg-color: var(--byrne-paper-deep);
+  --md-footer-bg-color: var(--byrne-ink);
+  --md-footer-bg-color--dark: #14110d;
+  --md-footer-fg-color: var(--byrne-paper);
+}
+
+/* Dark: the same page by lamplight. Brighter primaries so they still read. */
+[data-md-color-scheme="slate"] {
+  --byrne-paper: #1d1a15;
+  --byrne-paper-deep: #29251e;
+  --byrne-ink: #ece3cc;
+  --byrne-ink-soft: #b9ae95;
+  --byrne-red: #e5584b;
+  --byrne-yellow: #f0c13a;
+  --byrne-blue: #7aa7e6;
+  --md-default-bg-color: var(--byrne-paper);
+  --md-default-fg-color: var(--byrne-ink);
+  --md-default-fg-color--light: var(--byrne-ink-soft);
+  --md-typeset-color: var(--byrne-ink);
+  --md-primary-fg-color: var(--byrne-paper);
+  --md-primary-fg-color--light: var(--byrne-paper-deep);
+  --md-primary-fg-color--dark: var(--byrne-paper-deep);
+  --md-primary-bg-color: var(--byrne-ink);
+  --md-primary-bg-color--light: var(--byrne-ink-soft);
+  --md-accent-fg-color: var(--byrne-red);
+  --md-typeset-a-color: var(--byrne-blue);
+  --md-code-bg-color: var(--byrne-paper-deep);
+  --md-footer-bg-color: #14110d;
+  --md-footer-bg-color--dark: #0e0c09;
+  --md-footer-fg-color: var(--byrne-ink);
+}
+
+body,
+.md-main,
+.md-container { background-color: var(--byrne-paper); }
+
+/* ---------- Header and tabs: a title page, then the three-color rule ---------- */
 .md-header {
-  background-color: #450084;
-  color: #fff;
-  border-bottom: 3px solid #cbb677;
+  background-color: var(--byrne-paper);
+  color: var(--byrne-ink);
+  box-shadow: none;
   backdrop-filter: none;
 }
+.md-header__title {
+  font-family: var(--byrne-display);
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+}
+.md-header__button.md-logo img { height: 1.7rem; width: auto; }
 .md-header .md-search__button {
-  color: #fff;
-  background-color: rgba(255, 255, 255, 0.15);
+  color: var(--byrne-ink);
+  background-color: var(--byrne-paper-deep);
+  border-radius: 0;
 }
 .md-header .md-search__button kbd,
-.md-header .md-search__button * {
-  color: inherit;
+.md-header .md-search__button * { color: inherit; }
+
+.md-tabs {
+  background-color: var(--byrne-paper);
+  color: var(--byrne-ink);
+  border-bottom: 4px solid transparent;
+  border-image: var(--byrne-rule) 1;
+}
+.md-tabs__link {
+  font-variant: small-caps;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  opacity: 1;
+  color: var(--byrne-ink-soft);
+}
+.md-tabs__link:hover { color: var(--byrne-red); }
+.md-tabs__item--active .md-tabs__link {
+  color: var(--byrne-ink);
+  text-decoration: underline 2px var(--byrne-red);
+  text-underline-offset: 0.35em;
 }
 
-/* Page title underlined in gold, as on the old site */
+/* ---------- Type ---------- */
+.md-typeset {
+  font-size: 0.86rem;
+  line-height: 1.7;
+}
+.md-typeset h1,
+.md-typeset h2 {
+  font-family: var(--byrne-display);
+  color: var(--byrne-ink);
+  text-align: center;
+}
+
+/* Page title: spaced capitals, then a red triangle, yellow square and blue
+   circle, the way Byrne set his figures into the text. */
 .md-typeset h1 {
-  padding-bottom: 0.2em;
-  border-bottom: 1px solid #cbb677;
+  margin: 0.4em 0 1.2em;
+  padding: 0;
+  border: 0;
+  font-size: 1.9em;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.md-typeset h1::after {
+  content: "";
+  display: block;
+  width: 4.2rem;
+  height: 1rem;
+  margin: 0.5em auto 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 20'%3E%3Cpolygon points='2,18 20,18 11,2' fill='%23c8352a'/%3E%3Crect x='33' y='2' width='16' height='16' fill='%23e9b625'/%3E%3Ccircle cx='72' cy='10' r='8.5' fill='%231f4f8f'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.md-typeset h2 {
+  margin-top: 2.2em;
+  font-size: 1.25em;
+  font-weight: 400;
+  font-variant: small-caps;
+  letter-spacing: 0.1em;
+}
+.md-typeset h2::before,
+.md-typeset h2::after {
+  content: "";
+  display: inline-block;
+  width: 1.6em;
+  height: 1px;
+  margin: 0 0.6em;
+  vertical-align: middle;
+  background: var(--byrne-ink-soft);
+}
+.md-typeset h3 {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--byrne-ink);
+}
+.md-typeset .headerlink { color: var(--byrne-ink-soft); }
+
+/* Byrne's large red initial on the page's first paragraph, set in a square
+   block. flow-root keeps a one-line paragraph from wrapping the next one
+   around the initial. */
+.md-content__inner > h1 ~ p:first-of-type { display: flow-root; }
+.md-content__inner > h1 ~ p:first-of-type::first-letter {
+  float: left;
+  margin: 0.06em 0.22em 0.1em 0;
+  padding: 0.1em 0.28em 0.02em;
+  font-family: var(--byrne-display);
+  font-size: 4em;
+  line-height: 0.8;
+  color: var(--byrne-red);
+  border: 2px solid var(--byrne-blue);
+  box-shadow: 4px 4px 0 var(--byrne-yellow);
 }
 
-/* Figures: full-width image, caption right-aligned (old site) */
+/* Links: blue, red on hover, as Byrne set his lettered lines */
+.md-typeset a {
+  color: var(--byrne-blue);
+  text-decoration: underline 1px;
+  text-decoration-color: color-mix(in srgb, var(--byrne-blue) 35%, transparent);
+  text-underline-offset: 0.18em;
+}
+.md-typeset a:hover,
+.md-typeset a:focus {
+  color: var(--byrne-red);
+  text-decoration-color: var(--byrne-red);
+}
+.md-typeset .headerlink,
+.md-typeset h1 a,
+.md-typeset h2 a { text-decoration: none; }
+
+/* List markers cycle through the three colors */
+.md-typeset ul li::marker { color: var(--byrne-red); }
+.md-typeset ul li:nth-child(3n+2)::marker { color: var(--byrne-yellow); }
+.md-typeset ul li:nth-child(3n)::marker { color: var(--byrne-blue); }
+.md-typeset ol li::marker {
+  color: var(--byrne-red);
+  font-family: var(--byrne-display);
+}
+
+.md-typeset hr {
+  height: 3px;
+  border: 0;
+  background: var(--byrne-rule);
+  opacity: 0.85;
+}
+.md-typeset blockquote {
+  border-left: 3px solid var(--byrne-yellow);
+  color: var(--byrne-ink-soft);
+  font-style: italic;
+}
+
+/* Figures: full-width image, caption right-aligned in italic */
 .md-typeset figure {
   display: block;
   margin: 0 0 1.5em;
@@ -44,37 +227,64 @@
   max-width: none;
   margin: 0.4em 0 0;
   text-align: right;
-  font-style: normal;
+  font-style: italic;
   font-size: 0.85em;
+  color: var(--byrne-ink-soft);
 }
 
 /* Artwork posters: three to a row (the page's own .row/.column floats) */
 .md-typeset .row .column { box-sizing: border-box; }
 
+/* Tables: ruled like a printed table, no shading */
+.md-typeset table:not([class]) {
+  border: 0;
+  border-top: 2px solid var(--byrne-ink);
+  border-bottom: 2px solid var(--byrne-ink);
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  font-size: 0.8rem;
+}
+.md-typeset table:not([class]) th {
+  background: transparent;
+  color: var(--byrne-ink);
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--byrne-ink);
+}
+.md-typeset table:not([class]) td { border-top: 1px solid var(--byrne-paper-deep); }
+
 /* ---------- Bio sidebar ---------- */
 .bio {
   padding: 0 0.6rem 1rem 0.8rem;
-  font-size: 0.7rem;
-  line-height: 1.5;
+  font-size: 0.72rem;
+  line-height: 1.55;
 }
 .bio .portrait {
   width: 160px;
   height: 160px;
-  margin: 0.5rem auto 0.8rem;
+  margin: 0.6rem auto 0.9rem;
   border-radius: 50%;
-  border: 3px solid #cbb677;
+  border: 3px solid var(--byrne-blue);
+  box-shadow: 0 0 0 5px var(--byrne-paper), 0 0 0 8px var(--byrne-red);
   background-size: cover;
   background-position: center;
 }
-.bio h2 {
-  margin: 1.1em 0 0.3em;
-  padding-bottom: 0.15em;
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: #450084;
-  border-bottom: 1px solid #cbb677;
+.bio > p:first-of-type {
+  text-align: center;
+  font-style: italic;
 }
-[data-md-color-scheme="slate"] .bio h2 { color: #cbb677; }
+.bio h2 {
+  margin: 1.2em 0 0.35em;
+  padding-bottom: 0.15em;
+  font-family: var(--byrne-display);
+  font-size: 0.85rem;
+  font-weight: 400;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  color: var(--byrne-red);
+  border-bottom: 1px solid var(--byrne-ink-soft);
+}
 .bio p { margin: 0.4em 0; }
 .bio ul {
   margin: 0.3em 0;
@@ -84,8 +294,8 @@
 .bio li { margin: 0 0 0.5em; }
 .md-typeset .bio ul { margin-left: 0; list-style: none; }
 .md-typeset .bio li { margin-left: 0; }
-.bio a { color: var(--md-typeset-a-color); }
-.bio a:hover { color: var(--md-accent-fg-color); }
+.bio a { color: var(--byrne-blue); }
+.bio a:hover { color: var(--byrne-red); }
 .bio-social a { margin-right: 0.4em; }
 .bio-social img { vertical-align: middle; }
 [data-md-color-scheme="slate"] .bio-social img[alt="GitHub"] { filter: invert(1); }
@@ -101,10 +311,17 @@
   .md-sidebar--primary .bio { padding-top: 0.5rem; }
   .bio-inline {
     margin-top: 2rem;
-    border-top: 3px solid #cbb677;
+    padding-top: 1rem;
+    border-top: 4px solid transparent;
+    border-image: var(--byrne-rule) 1;
   }
   .bio-inline .bio { padding: 0; font-size: inherit; }
   .bio-inline .bio h2 { font-size: 1em; }
+  /* The slide-out menu's title bar */
+  .md-nav--primary .md-nav__title[for="__drawer"] {
+    background-color: var(--byrne-paper-deep);
+    color: var(--byrne-ink);
+  }
 }
 
 /* Keep the top tabs (Home · News · Publications · ...) visible at every
@@ -114,21 +331,29 @@
   .md-tabs__list { white-space: nowrap; }
 }
 
-/* Flat, square look, as on the department sites */
+/* Right-hand table of contents */
+.md-nav__link--active,
+.md-nav__link:hover { color: var(--byrne-red); }
+
+/* Flat, square corners, like a printed page */
 .md-typeset .md-button,
 .md-typeset .admonition,
 .md-typeset details { border-radius: 0; }
 
-/* Accessibility: a focus ring that shows on purple and on white */
+/* Footer: ink, with the three-color rule on top */
+.md-footer {
+  border-top: 4px solid transparent;
+  border-image: var(--byrne-rule) 1;
+}
+.md-footer-meta { background-color: var(--md-footer-bg-color--dark); }
+
+/* Accessibility: a focus ring that shows on cream and on ink */
 :focus-visible {
-  outline: 2px solid #450084;
+  outline: 2px solid var(--byrne-blue);
   outline-offset: 2px;
 }
 .md-header :focus-visible,
 .md-tabs :focus-visible {
-  outline: 3px solid #cbb677;
+  outline: 2px solid var(--byrne-red);
   outline-offset: 2px;
-}
-[data-md-color-scheme="slate"] :focus-visible {
-  outline-color: #cbb677;
 }
