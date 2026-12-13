@@ -3,7 +3,7 @@ site_name = "Prof. John C. Bowers"
 site_url = "https://w3.cs.jmu.edu/bowersjc/"
 site_description = "John C. Bowers, Associate Professor of Computer Science, James Madison University"
 site_author = "John C. Bowers"
-copyright = "© John C. Bowers 2015-present"
+copyright = "© John C. Bowers 2015-present<br>Design after Oliver Byrne's <a href=\"https://en.wikipedia.org/wiki/Oliver_Byrne_(mathematician)\"><em>The Elements of Euclid</em></a> (1847)."
 docs_dir = "docs"
 site_dir = "site"
 extra_css = ["stylesheets/extra.css"]
