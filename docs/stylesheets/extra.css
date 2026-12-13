@@ -164,22 +164,6 @@ body,
 }
 .md-typeset .headerlink { color: var(--byrne-ink-soft); }
 
-/* Byrne's large red initial on the page's first paragraph, set in a square
-   block. flow-root keeps a one-line paragraph from wrapping the next one
-   around the initial. */
-.md-content__inner > h1 ~ p:first-of-type { display: flow-root; }
-.md-content__inner > h1 ~ p:first-of-type::first-letter {
-  float: left;
-  margin: 0.06em 0.22em 0.1em 0;
-  padding: 0.1em 0.28em 0.02em;
-  font-family: var(--byrne-display);
-  font-size: 4em;
-  line-height: 0.8;
-  color: var(--byrne-red);
-  border: 2px solid var(--byrne-blue);
-  box-shadow: 4px 4px 0 var(--byrne-yellow);
-}
-
 /* Links: blue, red on hover, as Byrne set his lettered lines */
 .md-typeset a {
   color: var(--byrne-blue);
