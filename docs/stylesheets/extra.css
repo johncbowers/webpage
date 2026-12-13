@@ -264,9 +264,10 @@ body,
 .bio h2 {
   margin: 1.2em 0 0.35em;
   padding-bottom: 0.15em;
-  font-family: var(--byrne-display);
-  font-size: 0.85rem;
-  font-weight: 400;
+  /* Caslon Text bold: the Display face is too fine at this size */
+  font-family: "Libre Caslon Text", Georgia, serif;
+  font-size: 0.8rem;
+  font-weight: 700;
   font-variant: small-caps;
   letter-spacing: 0.08em;
   color: var(--byrne-red);
