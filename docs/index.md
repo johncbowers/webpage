@@ -2,7 +2,7 @@
 title: Bio
 ---
 
-# Bio
+# Bio { .home-title }
 
 <figure markdown>
 <img src="images/isat-circles-small.png" alt="Circle Packing of the ISAT/CS Building" style="width: 100%;"/>
