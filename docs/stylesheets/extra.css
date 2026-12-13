@@ -282,6 +282,13 @@ body,
   border-bottom: 1px solid var(--byrne-ink-soft);
 }
 .bio p { margin: 0.4em 0; }
+/* The term under a sidebar heading ("Fall 2026"), so the heading fits on one line */
+.bio h2 + .bio-term {
+  margin: -0.2em 0 0.4em;
+  font-style: italic;
+  font-size: 0.95em;
+  color: var(--byrne-ink-soft);
+}
 .bio ul {
   margin: 0.3em 0;
   padding: 0;
