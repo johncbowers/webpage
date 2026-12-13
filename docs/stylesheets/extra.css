@@ -103,6 +103,9 @@ body,
   color: var(--byrne-ink-soft);
 }
 .md-tabs__link:hover { color: var(--byrne-red); }
+/* The theme marks the current tab with a thin border along the rule; the
+   red underline does that job here. */
+.md-tabs__item--active { border-bottom: 0; }
 .md-tabs__item--active .md-tabs__link {
   color: var(--byrne-ink);
   text-decoration: underline 2px var(--byrne-red);
